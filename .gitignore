@@ -1,0 +1,60 @@
+﻿# Temporales Windows / Office
+~$*
+*.tmp
+*.bak
+*.log
+Thumbs.db
+Desktop.ini
+
+# Credenciales y secretos
+.env
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.cer
+secrets.*
+credentials.*
+config.local.*
+appsettings.Production.json
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# Node / JavaScript
+node_modules/
+dist/
+build/
+
+# Bases de datos y backups
+*.sql
+*.sqlite
+*.db
+*.dump
+
+# Comprimidos pesados
+*.zip
+*.rar
+*.7z
+
+# Accesos directos
+*.lnk
+
+# Multimedia y archivos pesados de proyectos
+pagina Web/FOTOS PROYECTOS/
+*.zip
+*.rar
+*.7z
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.lrf
+*.dng
+*.psd
+*.tif
+*.tiff

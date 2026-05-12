@@ -1,0 +1,25 @@
+{
+  "name": "instelec-dotaciones-seguridad-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/patch-vite-realpath.mjs",
+    "dev": "set VITE_SKIP_WINDOWS_NET_USE=1&& vite --configLoader native",
+    "build": "set VITE_SKIP_WINDOWS_NET_USE=1&& vite build --configLoader native",
+    "preview": "set VITE_SKIP_WINDOWS_NET_USE=1&& vite preview --configLoader native"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.1.1",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17"
+  }
+}
